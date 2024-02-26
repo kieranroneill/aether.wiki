@@ -43,8 +43,9 @@ The choice of using SHA-256 over SHA-512 merely came down to small character cou
 ## 3.1. What Went Well
 
 * The Merkle Tree root and proof generation was fully implemented.
-* Dcokerized.
+* The project was Dockerized.
 * Semi-implemented a brand; there is a logo, a name and some limited theming (font choice and primary color).
+* A CI/CD pipeline was setup that allows: pull request checks and a version releases based on commit messages (using the [commitlint][commitlint] convention).
 
 ## 3.2. What Didn't Go As Planned
 
@@ -70,6 +71,7 @@ I am a big fan of e2e testing and, given more time, I would setup an e2e testing
 <!-- links -->
 [app-router]: https://nextjs.org/docs/app
 [chakra-ui]: https://chakra-ui.com/
+[commitlint]: https://commitlint.js.org/
 [echo]: https://echo.labstack.com/
 [nextjs]: https://nextjs.org/
 [table-of-contents]: #table-of-contents
