@@ -47,12 +47,16 @@ The choice of using SHA-256 over SHA-512 merely came down to small character cou
 * Semi-implemented a brand; there is a logo, a name and some limited theming (font choice and primary color).
 * A CI/CD pipeline was setup that allows: pull request checks and a version releases based on commit messages (using the [commitlint][commitlint] convention).
 
+<sup>[Back to top ^][table-of-contents]</sup>
+
 ## 3.2. What Didn't Go As Planned
 
 * The Docker setup is for development only. While an attempt to create production-ready docker images was made, other aspects took priority.
 * When uploading files, the files are empty.
 * Merkle Tree root generation happens on the server only. However, the specs did mention that the client generates the Merkle Tree root, an oversight on my part, but can be implemented in the next iteration.
 * A lot of time was wasted on getting Next.js internationalization. When I create new frontend-facing projects, I ensure several features are made necessary and one of those is internationalization. Next.js makes Internationalization a bit more cumbersome and I spent far to long trying to get this working. However, I abandoned it in favor of actually getting on with the implementation. 
+
+<sup>[Back to top ^][table-of-contents]</sup>
 
 # 4. Improvements
 
@@ -67,6 +71,8 @@ The Merkle Tree algorithm has unit tests, but as it is a custom implementation, 
 ### End-to-end Tests
 
 I am a big fan of e2e testing and, given more time, I would setup an e2e testing framework.
+
+<sup>[Back to top ^][table-of-contents]</sup>
 
 <!-- links -->
 [app-router]: https://nextjs.org/docs/app
